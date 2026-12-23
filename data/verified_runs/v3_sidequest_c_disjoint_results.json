@@ -1,0 +1,1002 @@
+{
+  "experiment": "paper1_v3_sidequest_c_disjoint_11_masks",
+  "excluded_eval_seed": 42,
+  "excluded_eval_n": 1000,
+  "disjoint_seed": 1337,
+  "n_overlap_with_eval": 0,
+  "disjoint_item_ids": [
+    "tc_559",
+    "tc_1341",
+    "tc_1609",
+    "tc_2295",
+    "qz_127",
+    "qz_1141",
+    "qz_1345",
+    "qz_1382",
+    "qz_1417",
+    "qz_1665",
+    "qz_1794",
+    "qz_1952",
+    "qz_2225",
+    "qz_2231",
+    "qz_2787",
+    "qz_4005",
+    "qz_5082",
+    "qz_5236",
+    "qz_5270",
+    "qz_6128",
+    "qb_853",
+    "qb_1379",
+    "qb_2234",
+    "qb_2377",
+    "qb_2397",
+    "qb_2556",
+    "qb_2640",
+    "qb_2774",
+    "qb_3500",
+    "qb_3565",
+    "qb_3648",
+    "qb_3876",
+    "qb_4373",
+    "qb_4673",
+    "qb_4697",
+    "qb_4699",
+    "qb_4780",
+    "qb_4919",
+    "qb_5898",
+    "qb_5952",
+    "qb_6323",
+    "qb_6356",
+    "qb_6545",
+    "qb_6552",
+    "qb_6583",
+    "qb_6769",
+    "qb_7020",
+    "qb_7130",
+    "qb_7146",
+    "qb_7339",
+    "qb_7838",
+    "qb_7855",
+    "qb_8947",
+    "qb_9245",
+    "qb_9577",
+    "qb_9676",
+    "qb_9858",
+    "dpql_827",
+    "dpql_909",
+    "dpql_1021",
+    "dpql_1068",
+    "dpql_1224",
+    "dpql_1491",
+    "dpql_1576",
+    "dpql_2209",
+    "dpql_2210",
+    "dpql_3066",
+    "dpql_3425",
+    "dpql_3499",
+    "dpql_3573",
+    "dpql_3797",
+    "dpql_4305",
+    "dpql_4610",
+    "dpql_4810",
+    "dpql_4889",
+    "dpql_5235",
+    "wh_176",
+    "wh_203",
+    "wh_451",
+    "wh_829",
+    "wh_1674",
+    "wh_1780",
+    "wh_1985",
+    "wh_1998",
+    "wh_2003",
+    "wh_2256",
+    "wh_2834",
+    "wh_2890",
+    "wh_4151",
+    "bb_751",
+    "bb_954",
+    "bb_1288",
+    "bb_1780",
+    "bb_2831",
+    "bb_3778",
+    "bb_3851",
+    "bb_4587",
+    "bb_4887",
+    "bb_5116",
+    "bb_5173",
+    "bb_5225",
+    "bb_6162",
+    "bb_6248",
+    "bb_7700",
+    "bb_7939",
+    "bb_8093",
+    "bb_9177",
+    "qw_145",
+    "qw_180",
+    "qw_1282",
+    "qw_1297",
+    "qw_1947",
+    "qw_2109",
+    "qw_2164",
+    "qw_2661",
+    "qw_2792",
+    "qw_3163",
+    "qw_3246",
+    "qw_3353",
+    "qw_4121",
+    "qw_4287",
+    "qw_5775",
+    "qw_5965",
+    "qw_6020",
+    "qw_6435",
+    "qw_6693",
+    "qw_6833",
+    "qw_7352",
+    "qw_7442",
+    "qw_7563",
+    "qw_8126",
+    "qw_8999",
+    "qw_10171",
+    "qw_10894",
+    "qw_11460",
+    "qw_13073",
+    "qw_13369",
+    "qw_13763",
+    "qw_13879",
+    "qw_14016",
+    "qw_14413",
+    "qw_14417",
+    "qw_14469",
+    "qw_14602",
+    "qw_15314",
+    "qw_15694",
+    "qw_15697",
+    "qw_16440",
+    "qw_16469",
+    "jp_338",
+    "jp_909",
+    "jp_968",
+    "jp_1212",
+    "jp_1742",
+    "jp_2119",
+    "jp_2243",
+    "jp_3344",
+    "jp_3453",
+    "jp_3590",
+    "jp_3613",
+    "jp_4067",
+    "jp_4099",
+    "jp_4235",
+    "jp_4344",
+    "sfq_634",
+    "sfq_646",
+    "sfq_668",
+    "sfq_735",
+    "sfq_797",
+    "sfq_1470",
+    "sfq_1664",
+    "sfq_2501",
+    "sfq_2623",
+    "sfq_2763",
+    "sfq_2778",
+    "sfq_4016",
+    "sfq_4306",
+    "sfq_6142",
+    "sfq_6152",
+    "sfq_6576",
+    "sfq_7427",
+    "sfq_7537",
+    "sfq_8582",
+    "sfq_9311",
+    "sfq_9889",
+    "sfq_10336",
+    "sfq_10348",
+    "sfq_10702",
+    "sfq_11200",
+    "sfq_11914",
+    "sfq_12195",
+    "sfq_12855",
+    "sfq_13175",
+    "sfq_13336",
+    "sfq_13877",
+    "sfq_14439",
+    "sfq_14481",
+    "sfq_14491",
+    "sfq_14611",
+    "sfq_14910",
+    "sfq_15417",
+    "sfq_16704",
+    "sfq_16741",
+    "sfq_16838",
+    "sfq_16908",
+    "sfq_17886",
+    "sfq_17967",
+    "sfq_18637",
+    "sfq_19334",
+    "sfq_19768",
+    "sfq_20557",
+    "sfq_22175",
+    "sfq_22405",
+    "sfq_22623",
+    "sfq_22936",
+    "sfq_22964",
+    "sfq_22980",
+    "sfq_23080",
+    "sfq_23082",
+    "sfq_23359",
+    "sfq_24087",
+    "sfq_24120",
+    "sfq_24815",
+    "sfq_25123",
+    "sfq_25398",
+    "sfq_25880",
+    "sfq_25944",
+    "sfq_26081",
+    "tb_634",
+    "tb_2267",
+    "odql_222",
+    "odql_2412",
+    "odql_3293",
+    "odql_4062",
+    "odql_5532",
+    "odql_5682",
+    "odql_5783",
+    "odql_6028",
+    "odql_6311",
+    "odql_6831",
+    "odql_7986",
+    "odql_8369",
+    "odql_8420",
+    "odql_8763",
+    "odql_8845",
+    "odql_9169",
+    "odql_9352",
+    "odql_9686",
+    "odql_9858",
+    "odql_9965",
+    "odql_10143",
+    "odql_10257",
+    "odql_10472",
+    "odql_10497",
+    "odql_10780",
+    "odql_11725",
+    "odql_11899",
+    "odql_12334",
+    "odql_12923",
+    "odql_13000",
+    "odql_13192",
+    "odql_13554",
+    "odql_13821",
+    "odql_14025",
+    "odql_14141",
+    "odql_14327",
+    "bt_160",
+    "bt_1029",
+    "bt_1043",
+    "bt_1545",
+    "bt_2287",
+    "bt_3153",
+    "qf_630",
+    "qf_944",
+    "qf_957",
+    "qf_1530",
+    "qf_1637",
+    "qf_3360",
+    "qg_86",
+    "qg_659",
+    "qg_808",
+    "qg_1057",
+    "qg_1362",
+    "qg_2556",
+    "qg_3171",
+    "qg_4053",
+    "tc_886",
+    "tc_1009",
+    "tc_1128",
+    "tc_2299",
+    "tc_2580",
+    "qz_63",
+    "qz_204",
+    "qz_438",
+    "qz_690",
+    "qz_726",
+    "qz_737",
+    "qz_2260",
+    "qz_3127",
+    "qz_3320",
+    "qz_3708",
+    "qz_4638",
+    "qz_6316",
+    "qz_6596",
+    "qb_162",
+    "qb_304",
+    "qb_306",
+    "qb_907",
+    "qb_1030",
+    "qb_2461",
+    "qb_2546",
+    "qb_2689",
+    "qb_2901",
+    "qb_3129",
+    "qb_3225",
+    "qb_3855",
+    "qb_4017",
+    "qb_4336",
+    "qb_5408",
+    "qb_7975",
+    "qb_8918",
+    "qb_9208",
+    "qb_9245",
+    "qb_9289",
+    "qb_9954",
+    "dpql_1263",
+    "dpql_1967",
+    "dpql_2179",
+    "dpql_2596",
+    "dpql_2929",
+    "dpql_2986",
+    "dpql_3202",
+    "dpql_3512",
+    "dpql_3955",
+    "dpql_3982",
+    "dpql_3993",
+    "dpql_4731",
+    "dpql_5235",
+    "dpql_5636",
+    "dpql_6246",
+    "wh_30",
+    "wh_925",
+    "wh_1527",
+    "wh_1647",
+    "wh_2790",
+    "wh_2835",
+    "wh_2955",
+    "wh_3298",
+    "wh_3608",
+    "bb_1372",
+    "bb_2269",
+    "bb_2323",
+    "bb_2748",
+    "bb_2863",
+    "bb_4224",
+    "bb_4336",
+    "bb_4368",
+    "bb_5050",
+    "bb_5126",
+    "bb_6069",
+    "bb_6092",
+    "bb_7609",
+    "bb_7728",
+    "bb_8494",
+    "bb_8989",
+    "bb_9279",
+    "qw_62",
+    "qw_491",
+    "qw_548",
+    "qw_688",
+    "qw_829",
+    "qw_1393",
+    "qw_2672",
+    "qw_2858",
+    "qw_3353",
+    "qw_3681",
+    "qw_3733",
+    "qw_3752",
+    "qw_4039",
+    "qw_4875",
+    "qw_6656",
+    "qw_6702",
+    "qw_7108",
+    "qw_7115",
+    "qw_8487",
+    "qw_9105",
+    "qw_9549",
+    "qw_10472",
+    "qw_11386",
+    "qw_11432",
+    "qw_11743",
+    "qw_13108",
+    "qw_13951",
+    "jp_653",
+    "jp_927",
+    "jp_3569",
+    "jp_3704",
+    "jp_3841",
+    "jp_4009",
+    "jp_4103",
+    "jp_4278",
+    "sfq_1263",
+    "sfq_1748",
+    "sfq_1804",
+    "sfq_2698",
+    "sfq_3197",
+    "sfq_4164",
+    "sfq_4907",
+    "sfq_4968",
+    "sfq_5791",
+    "sfq_5799",
+    "sfq_6038",
+    "sfq_7366",
+    "sfq_8662",
+    "sfq_9883",
+    "sfq_10099",
+    "sfq_10214",
+    "sfq_10948",
+    "sfq_12180",
+    "sfq_12193",
+    "sfq_12360",
+    "sfq_13483",
+    "sfq_13799",
+    "sfq_14052",
+    "sfq_14587",
+    "sfq_15026",
+    "sfq_15881",
+    "sfq_16122",
+    "sfq_17203",
+    "sfq_18764",
+    "sfq_19603",
+    "sfq_20251",
+    "sfq_20364",
+    "sfq_21788",
+    "sfq_21921",
+    "sfq_22144",
+    "sfq_22172",
+    "sfq_22682",
+    "sfq_22980",
+    "sfq_23080",
+    "sfq_23123",
+    "sfq_24460",
+    "sfq_25673",
+    "sfq_25784",
+    "sfq_25785",
+    "sfq_26192",
+    "tb_83",
+    "tb_409",
+    "tb_1447",
+    "tb_1448",
+    "tb_1860",
+    "odql_701",
+    "odql_1304",
+    "odql_1389",
+    "odql_1440",
+    "odql_1598",
+    "odql_2438",
+    "odql_3170",
+    "odql_3651",
+    "odql_3668",
+    "odql_3793",
+    "odql_3864",
+    "odql_5633",
+    "odql_5758",
+    "odql_6990",
+    "odql_8180",
+    "odql_9169",
+    "odql_10031",
+    "odql_10483",
+    "odql_10612",
+    "odql_11076",
+    "odql_11389",
+    "odql_11864",
+    "odql_12438",
+    "odql_12441",
+    "odql_13215",
+    "odql_13258",
+    "odql_13285",
+    "odql_14012",
+    "odql_14236",
+    "odql_14364",
+    "odql_14829",
+    "bt_1",
+    "bt_1101",
+    "bt_2025",
+    "bt_3228",
+    "qf_17",
+    "qf_1178",
+    "qf_1216",
+    "qf_1650",
+    "qf_1686",
+    "qf_1890",
+    "qf_1931",
+    "qf_3671",
+    "qg_1439",
+    "qg_1902",
+    "qg_2138",
+    "qg_2705",
+    "qg_2992",
+    "qg_3921"
+  ],
+  "models": {
+    "olmo2_7b": {
+      "model": "allenai/OLMo-2-1124-7B-Instruct",
+      "n_layers": 32,
+      "n_items": 500,
+      "base_acc": 0.49,
+      "top4_layers": [
+        1,
+        5,
+        8,
+        3
+      ],
+      "masks": {
+        "base_zero": {
+          "n_active_layers": 0,
+          "auroc": 0.7902,
+          "brier": 0.3586,
+          "ece": 0.3865,
+          "lift_retained_pct": 0.0
+        },
+        "full_lora": {
+          "n_active_layers": 32,
+          "auroc": 0.8372,
+          "brier": 0.204,
+          "ece": 0.1905,
+          "lift_retained_pct": 100.0
+        },
+        "only_Q1": {
+          "n_active_layers": 8,
+          "auroc": 0.8173,
+          "brier": 0.1774,
+          "ece": 0.0737,
+          "lift_retained_pct": 57.7
+        },
+        "drop_Q1": {
+          "n_active_layers": 24,
+          "auroc": 0.826,
+          "brier": 0.1754,
+          "ece": 0.0796,
+          "lift_retained_pct": 76.2
+        },
+        "only_Q2": {
+          "n_active_layers": 8,
+          "auroc": 0.8259,
+          "brier": 0.1718,
+          "ece": 0.0671,
+          "lift_retained_pct": 76.0
+        },
+        "drop_Q2": {
+          "n_active_layers": 24,
+          "auroc": 0.82,
+          "brier": 0.1733,
+          "ece": 0.0594,
+          "lift_retained_pct": 63.4
+        },
+        "only_Q3": {
+          "n_active_layers": 8,
+          "auroc": 0.7961,
+          "brier": 0.3154,
+          "ece": 0.3369,
+          "lift_retained_pct": 12.6
+        },
+        "drop_Q3": {
+          "n_active_layers": 24,
+          "auroc": 0.8369,
+          "brier": 0.1958,
+          "ece": 0.1697,
+          "lift_retained_pct": 99.4
+        },
+        "only_Q4": {
+          "n_active_layers": 8,
+          "auroc": 0.7917,
+          "brier": 0.346,
+          "ece": 0.3728,
+          "lift_retained_pct": 3.2
+        },
+        "drop_Q4": {
+          "n_active_layers": 24,
+          "auroc": 0.837,
+          "brier": 0.202,
+          "ece": 0.1854,
+          "lift_retained_pct": 99.6
+        },
+        "drop_top4_norm_layers": {
+          "n_active_layers": 28,
+          "auroc": 0.8304,
+          "brier": 0.1905,
+          "ece": 0.1505,
+          "lift_retained_pct": 85.5
+        }
+      },
+      "paired_bootstrap_contrasts": {
+        "full_vs_base": {
+          "delta_auroc": {
+            "point": 0.047,
+            "ci95": [
+              0.0262,
+              0.0681
+            ],
+            "p_two_sided": 0.0002
+          },
+          "delta_ece": {
+            "point": -0.196,
+            "ci95": [
+              -0.267,
+              -0.1255
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q2_vs_only_Q4": {
+          "delta_auroc": {
+            "point": 0.0341,
+            "ci95": [
+              0.0185,
+              0.0498
+            ],
+            "p_two_sided": 0.0002
+          },
+          "delta_ece": {
+            "point": -0.3057,
+            "ci95": [
+              -0.3458,
+              -0.2382
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q3_vs_only_Q2": {
+          "delta_auroc": {
+            "point": -0.0298,
+            "ci95": [
+              -0.044,
+              -0.0159
+            ],
+            "p_two_sided": 0.0002
+          },
+          "delta_ece": {
+            "point": 0.2698,
+            "ci95": [
+              0.2023,
+              0.3094
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q3_vs_only_Q4": {
+          "delta_auroc": {
+            "point": 0.0044,
+            "ci95": [
+              0.0009,
+              0.0081
+            ],
+            "p_two_sided": 0.016798
+          },
+          "delta_ece": {
+            "point": -0.0359,
+            "ci95": [
+              -0.0423,
+              -0.0305
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q2_vs_only_Q1": {
+          "delta_auroc": {
+            "point": 0.0086,
+            "ci95": [
+              -0.0007,
+              0.0178
+            ],
+            "p_two_sided": 0.070993
+          },
+          "delta_ece": {
+            "point": -0.0066,
+            "ci95": [
+              -0.0428,
+              0.0289
+            ],
+            "p_two_sided": 0.685531
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_Q2_vs_full": {
+          "delta_auroc": {
+            "point": -0.0172,
+            "ci95": [
+              -0.0287,
+              -0.0052
+            ],
+            "p_two_sided": 0.005
+          },
+          "delta_ece": {
+            "point": -0.1311,
+            "ci95": [
+              -0.1606,
+              -0.0679
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_Q3_vs_full": {
+          "delta_auroc": {
+            "point": -0.0003,
+            "ci95": [
+              -0.0023,
+              0.0018
+            ],
+            "p_two_sided": 0.753925
+          },
+          "delta_ece": {
+            "point": -0.0208,
+            "ci95": [
+              -0.0252,
+              -0.0162
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_top4_vs_full": {
+          "delta_auroc": {
+            "point": -0.0069,
+            "ci95": [
+              -0.0114,
+              -0.0025
+            ],
+            "p_two_sided": 0.0016
+          },
+          "delta_ece": {
+            "point": -0.0401,
+            "ci95": [
+              -0.0456,
+              -0.0322
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        }
+      }
+    },
+    "qwen25_7b": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "n_layers": 28,
+      "n_items": 500,
+      "base_acc": 0.522,
+      "top4_layers": [
+        12,
+        14,
+        19,
+        21
+      ],
+      "masks": {
+        "base_zero": {
+          "n_active_layers": 0,
+          "auroc": 0.8553,
+          "brier": 0.387,
+          "ece": 0.4035,
+          "lift_retained_pct": 0.0
+        },
+        "full_lora": {
+          "n_active_layers": 28,
+          "auroc": 0.8767,
+          "brier": 0.1419,
+          "ece": 0.0453,
+          "lift_retained_pct": 100.0
+        },
+        "only_Q1": {
+          "n_active_layers": 7,
+          "auroc": 0.8629,
+          "brier": 0.2598,
+          "ece": 0.272,
+          "lift_retained_pct": 35.5
+        },
+        "drop_Q1": {
+          "n_active_layers": 21,
+          "auroc": 0.8745,
+          "brier": 0.1404,
+          "ece": 0.0426,
+          "lift_retained_pct": 89.7
+        },
+        "only_Q2": {
+          "n_active_layers": 7,
+          "auroc": 0.8628,
+          "brier": 0.2053,
+          "ece": 0.199,
+          "lift_retained_pct": 35.0
+        },
+        "drop_Q2": {
+          "n_active_layers": 21,
+          "auroc": 0.8838,
+          "brier": 0.143,
+          "ece": 0.0642,
+          "lift_retained_pct": 133.2
+        },
+        "only_Q3": {
+          "n_active_layers": 7,
+          "auroc": 0.8813,
+          "brier": 0.1844,
+          "ece": 0.1867,
+          "lift_retained_pct": 121.5
+        },
+        "drop_Q3": {
+          "n_active_layers": 21,
+          "auroc": 0.8628,
+          "brier": 0.1571,
+          "ece": 0.0942,
+          "lift_retained_pct": 35.0
+        },
+        "only_Q4": {
+          "n_active_layers": 7,
+          "auroc": 0.8592,
+          "brier": 0.3208,
+          "ece": 0.3524,
+          "lift_retained_pct": 18.2
+        },
+        "drop_Q4": {
+          "n_active_layers": 21,
+          "auroc": 0.8776,
+          "brier": 0.1442,
+          "ece": 0.0718,
+          "lift_retained_pct": 104.2
+        },
+        "drop_top4_norm_layers": {
+          "n_active_layers": 24,
+          "auroc": 0.8761,
+          "brier": 0.1458,
+          "ece": 0.0636,
+          "lift_retained_pct": 97.2
+        }
+      },
+      "paired_bootstrap_contrasts": {
+        "full_vs_base": {
+          "delta_auroc": {
+            "point": 0.0214,
+            "ci95": [
+              -0.0016,
+              0.0438
+            ],
+            "p_two_sided": 0.068393
+          },
+          "delta_ece": {
+            "point": -0.3582,
+            "ci95": [
+              -0.3939,
+              -0.2914
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q2_vs_only_Q4": {
+          "delta_auroc": {
+            "point": 0.0036,
+            "ci95": [
+              -0.0111,
+              0.0171
+            ],
+            "p_two_sided": 0.612739
+          },
+          "delta_ece": {
+            "point": -0.1534,
+            "ci95": [
+              -0.177,
+              -0.1237
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q3_vs_only_Q2": {
+          "delta_auroc": {
+            "point": 0.0185,
+            "ci95": [
+              0.0078,
+              0.0303
+            ],
+            "p_two_sided": 0.0006
+          },
+          "delta_ece": {
+            "point": -0.0123,
+            "ci95": [
+              -0.0338,
+              0.0006
+            ],
+            "p_two_sided": 0.062994
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q3_vs_only_Q4": {
+          "delta_auroc": {
+            "point": 0.0221,
+            "ci95": [
+              0.0119,
+              0.0325
+            ],
+            "p_two_sided": 0.0002
+          },
+          "delta_ece": {
+            "point": -0.1657,
+            "ci95": [
+              -0.1837,
+              -0.1488
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "only_Q2_vs_only_Q1": {
+          "delta_auroc": {
+            "point": -0.0001,
+            "ci95": [
+              -0.0122,
+              0.0116
+            ],
+            "p_two_sided": 0.970703
+          },
+          "delta_ece": {
+            "point": -0.073,
+            "ci95": [
+              -0.0892,
+              -0.0517
+            ],
+            "p_two_sided": 0.0002
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_Q2_vs_full": {
+          "delta_auroc": {
+            "point": 0.0071,
+            "ci95": [
+              -0.0022,
+              0.0167
+            ],
+            "p_two_sided": 0.131187
+          },
+          "delta_ece": {
+            "point": 0.0188,
+            "ci95": [
+              -0.0275,
+              0.0504
+            ],
+            "p_two_sided": 0.534947
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_Q3_vs_full": {
+          "delta_auroc": {
+            "point": -0.0139,
+            "ci95": [
+              -0.0228,
+              -0.0053
+            ],
+            "p_two_sided": 0.0012
+          },
+          "delta_ece": {
+            "point": 0.0488,
+            "ci95": [
+              0.007,
+              0.0734
+            ],
+            "p_two_sided": 0.020998
+          },
+          "n_valid_boot": 10000
+        },
+        "drop_top4_vs_full": {
+          "delta_auroc": {
+            "point": -0.0006,
+            "ci95": [
+              -0.0064,
+              0.0055
+            ],
+            "p_two_sided": 0.835916
+          },
+          "delta_ece": {
+            "point": 0.0183,
+            "ci95": [
+              -0.0202,
+              0.0444
+            ],
+            "p_two_sided": 0.414359
+          },
+          "n_valid_boot": 10000
+        }
+      }
+    }
+  },
+  "total_seconds": 437.36
+}
