@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency SHA-256 verifier for the 18 Paper #1 verified run JSON artifacts."""
+"""Zero-dependency SHA-256 verifier for the 19 Paper #1 verified run JSON artifacts."""
 
 from __future__ import annotations
 
@@ -27,8 +27,8 @@ def main() -> int:
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     entries = manifest.get("files", [])
-    if len(entries) != 18:
-        print(f"ERROR: Expected 18 manifest entries, found {len(entries)}", file=sys.stderr)
+    if len(entries) != 19:
+        print(f"ERROR: Expected 19 manifest entries, found {len(entries)}", file=sys.stderr)
         return 1
 
     expected_names = {e["filename"] for e in entries}

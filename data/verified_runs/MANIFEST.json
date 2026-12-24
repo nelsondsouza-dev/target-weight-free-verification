@@ -1,5 +1,5 @@
 {
-  "generated_by": "paper1_v3_public_manifest",
+  "generated_by": "paper1_v4_public_manifest",
   "files": [
     {
       "filename": "sidequest_a_screen.json",
@@ -90,6 +90,11 @@
       "filename": "v3_t_source_em_results.json",
       "bytes": 90583,
       "sha256": "36d0c9babc715a706faf922d1db36cd5974bda246bf150f44b7fb7ea583668f4"
+    },
+    {
+      "filename": "v4_option_b_controls_results.json",
+      "bytes": 171326,
+      "sha256": "d9118dba4258795d259bd96e494ba13849b84c1a43dcf8e3adb7e4f291a78e7a"
     }
   ]
 }
