@@ -1,7 +1,8 @@
 # Target-Weight-Free Cross-Family Verification: Untrained Baselines, Conditional Shift, and Limits of Mid-Depth Localization
 
 **Author:** Nelson Dsouza ([ORCID: 0009-0008-5328-2722](https://orcid.org/0009-0008-5328-2722))  
-**Preprint (Zenodo DOI):** [10.5281/zenodo.25574482](https://doi.org/10.5281/zenodo.25574482)
+**Preprint (Zenodo DOI):** [10.5281/zenodo.25574482](https://doi.org/10.5281/zenodo.25574482)  
+**Plain-language summary:** [nelsondsouza.dev/research/target-weight-free-verification](https://www.nelsondsouza.dev/research/target-weight-free-verification)
 
 ---
 
